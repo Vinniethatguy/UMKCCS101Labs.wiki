@@ -6,4 +6,4 @@ CS101LPage 2of 3ask for an output file.  While a FileNotFoundError won’t be th
 This assignment was very difficult, but I start out with an variable that checks for illegal characters in a text file name. Then its followed by a while loop, asking for the minimum mpg, and a if/elif and else statements. We are only looking for the 0,1,2,-3 index values of out list in the text file. I used with open, because its a lot easier to run than the open and close functions.
 
 ![](https://github.com/Vinniethatguy/UMKCCS101Labs/blob/main/Assignment%207/screenshots/8BC0CAE1-DEE5-49AE-9D93-28D74CF0BE90.jpeg)
-
+![](https://github.com/Vinniethatguy/UMKCCS101Labs/blob/main/Assignment%207/screenshots/B67FB79D-FCBD-48E9-9CCD-649B67F2CCE9.jpeg)
