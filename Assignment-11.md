@@ -6,3 +6,4 @@ Exclude all words that are 3 characters or less.
 ●You may not finish it all, but work out as much as you can in an orderly manner.  Plan your time efficiently
 
 ![](https://github.com/Vinniethatguy/UMKCCS101Labs/blob/main/Assignment%2011/screenshots/09574A02-3CD6-4D5E-9786-1629283C9916.jpeg)
+![](https://github.com/Vinniethatguy/UMKCCS101Labs/blob/main/Assignment%2011/screenshots/DE10097E-11EE-4223-BE3E-9F4DF01A00A9.jpeg)
