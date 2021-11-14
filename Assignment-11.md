@@ -4,3 +4,5 @@ Exclude all words that are 3 characters or less.
 ●Output the number words that appear only once. ( How many words are only used once ) ( Only words more than 3 characters )●Output how many unique words there are. ( Only words more than 3 characters )
 ●Recover gracefully from the user providing an invalid file.
 ●You may not finish it all, but work out as much as you can in an orderly manner.  Plan your time efficiently
+
+![](https://github.com/Vinniethatguy/UMKCCS101Labs/blob/main/Assignment%2011/screenshots/09574A02-3CD6-4D5E-9786-1629283C9916.jpeg)
